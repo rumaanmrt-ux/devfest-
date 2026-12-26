@@ -177,10 +177,7 @@ The Agentic Dispatch module supports configurable communication workflows for re
 
 | Team Member | Role |
 | :--- | :--- |
-| **Muhammad Rumaan** | Team Lead |
-| **Somia Iqbal** | Team Member |
-| **Aroosh Aamir** | Team Member |
-| **Hussain Muhammad** | Team Member |
+| **Muhammad Rumaan** | Team lead |
 
 **Institute of Space Technology — Islamabad, Pakistan 🇵🇰**
 
@@ -198,7 +195,7 @@ ORBITAL RESQ is a hackathon prototype designed for decision support. Data freshn
 
 ## 🔵 🔴 🟡 🟢
 
-### Developed for Road to DevFest Islamabad
+### Developed for  DevFest Islamabad
 
 **Google Developer Group Islamabad**  
 **×**  
@@ -214,6 +211,6 @@ ORBITAL RESQ is a hackathon prototype designed for decision support. Data freshn
 
 ⭐ Star this repository if you believe in technology for a safer world.
 
-**Made with ❤️ by Team RASH**
+**Made with ❤️ by Rumaan**
 
 </div>
